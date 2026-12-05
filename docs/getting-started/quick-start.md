@@ -8,6 +8,12 @@ Get tududi running in 2 minutes with one command.
 
 ---
 
+## Deploy on Weeny Cloud
+
+The template starts tududi with PostgreSQL and a private HTTPS address. When the installation finishes, use the generated owner password in `/data/tududi/config.env` on the server to sign in as `owner@example.test`.
+
+[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/tududi)
+
 ## Step 1: Install Docker
 
 Need Docker? **[Get Docker](https://docs.docker.com/get-docker/)** (takes 1 minute)
